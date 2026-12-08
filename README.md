@@ -72,12 +72,15 @@ disp("DFT Analysis Completed Successfully");
 # OUTPUT: 
 
 1.original audio signal:
+
 <img width="717" height="196" alt="image" src="https://github.com/user-attachments/assets/f2e393aa-5cd7-4a50-bc98-656c8914968e" />
 
 2.DFT frequency spectrum:
+
 <img width="698" height="197" alt="image" src="https://github.com/user-attachments/assets/51323800-1ca0-4bd0-8aa7-aae66a694e05" />
 
 3.filtered audio signal:
+
 <img width="722" height="195" alt="image" src="https://github.com/user-attachments/assets/8545fc04-a354-48e6-9e16-9589bab3849f" />
 
 
